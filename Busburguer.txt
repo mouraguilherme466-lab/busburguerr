@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BusBurguer | Hambúrguer Artesanal em Brasília</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:80px;
+gap:60px;
+background:#111;
+}
+
+.texto{
+max-width:550px;
+}
+
+.texto h1{
+font-size:60px;
+line-height:70px;
+margin-bottom:20px;
+}
+
+.texto span{
+color:#ff3b30;
+}
+
+.texto p{
+font-size:18px;
+color:#ddd;
+margin-bottom:35px;
+}
+
+.botao{
+
+display:inline-block;
+padding:16px 38px;
+background:#ff3b30;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+transition:.3s;
+}
+
+.botao:hover{
+
+background:#ff5a4d;
+transform:translateY(-3px);
+
+}
+
+.imagem img{
+
+width:520px;
+border-radius:40px;
+box-shadow:0 20px 40px rgba(0,0,0,.5);
+
+}
+
+section{
+
+padding:80px 12%;
+}
+
+.titulo{
+
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+.card{
+
+background:#1b1b1b;
+padding:30px;
+border-radius:20px;
+text-align:center;
+
+}
+
+.card h3{
+
+color:#ffb300;
+margin-bottom:10px;
+
+}
+
+.avaliacoes{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+
+}
+
+.review{
+
+background:#1b1b1b;
+padding:25px;
+border-left:5px solid #ff3b30;
+border-radius:15px;
+
+}
+
+footer{
+
+background:#0a0a0a;
+padding:60px;
+text-align:center;
+
+}
+
+footer h2{
+
+margin-bottom:20px;
+
+}
+
+footer p{
+
+margin:8px;
+
+}
+
+.whats{
+
+margin-top:25px;
+display:inline-block;
+padding:16px 40px;
+background:#25D366;
+color:white;
+font-weight:bold;
+border-radius:40px;
+text-decoration:none;
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="texto">
+
+<h1>
+Bus<span>Burguer</span><br>
+Hambúrguer Artesanal<br>
+em Brasília - DF
+</h1>
+
+<p>
+
+Sabor que conquista na primeira mordida.
+
+Hambúrgueres artesanais preparados com ingredientes selecionados, carnes suculentas e muito sabor.
+
+</p>
+
+<a class="botao" href="https://wa.me/5561993779238" target="_blank">
+
+🍔 Pedir pelo WhatsApp
+
+</a>
+
+</div>
+
+<div class="imagem">
+
+<img src="banner.jpg" alt="BusBurguer">
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="titulo">
+Por que escolher a BusBurguer?
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🍔 Artesanal</h3>
+<p>Hambúrgueres preparados na hora.</p>
+</div>
+
+<div class="card">
+<h3>🥩 Ingredientes</h3>
+<p>Carnes e ingredientes selecionados.</p>
+</div>
+
+<div class="card">
+<h3>❤️ Atendimento</h3>
+<p>Experiência agradável para toda família.</p>
+</div>
+
+<div class="card">
+<h3>🔥 Muito Sabor</h3>
+<p>Uma explosão de sabor em cada mordida.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">
+Sobre a BusBurguer
+</h2>
+
+<p style="text-align:center;font-size:18px;max-width:900px;margin:auto;line-height:35px;">
+
+A BusBurguer é uma hamburgueria localizada no SCIA, em Brasília - DF.
+Nosso compromisso é oferecer hambúrgueres artesanais preparados com ingredientes frescos, qualidade e muito carinho.
+Seja para comer no local ou fazer seu pedido, queremos proporcionar uma experiência inesquecível.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="titulo">
+O que nossos clientes dizem
+</h2>
+
+<div class="avaliacoes">
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"Os hambúrguer e as cremes são Show."
+
+</p>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"A experiência vale a pena, muito delicioso e agradável."
+
+</p>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+"Um dos melhores hambúrgueres que já comi. Parabéns 👏"
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>
+
+📍 Visite a BusBurguer
+
+</h2>
+
+<p><strong>Endereço:</strong></p>
+
+<p>St. Oeste - SCIA</p>
+
+<p>Brasília - DF</p>
+
+<p>
+
+🕒 Aberto todos os dias<br>
+
+Fecha às 23:30
+
+</p>
+
+<p>
+
+📞 (61) 99377-9238
+
+</p>
+
+<a class="whats"
+href="https://wa.me/5561993779238"
+target="_blank">
+
+Conversar no WhatsApp
+
+</a>
+
+</footer>
+
+</body>
+</html>
